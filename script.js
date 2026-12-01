@@ -66,8 +66,8 @@ function initBlommyDays() {
 
   const products = {
 
-    // BOUQUETS - 12 PRODUCTS
-    bouquets: Array.from({ length: 12 }, (_, i) => ({
+    // BOUQUETS - 20 PRODUCTS
+    bouquets: Array.from({ length: 20 }, (_, i) => ({
       name: "بوكيه",
       image: `images/bouquets/bouquet (${i + 1}).jpg`
     }))
